@@ -1,8 +1,9 @@
-# Yuhan Song
-Undergraduate student,  Peking University,  2019-2023.
+# 👋 Hi There!
 
-Ph.D student, Peking University, 2023-Present.
+I am **Yuhan Song (宋宇晗)**, currently a third-year Ph.D. student in Computer Science at [Peking University](https://www.pku.edu.cn/), advised by Prof. [Houfeng Wang](https://cs.pku.edu.cn/info/1230/2025.htm).
 
-Email: songyuhan (AT) pku.edu.cn
+My research interests broadly span natural language processing (NLP), with a particular focus on **large language models (LLMs)**, **text-audio multimodality**, and **dialogues**.
 
-Now interested in natural language processing (NLP).
+**Email**: songyuhan (AT) pku.edu.cn
+
+**Homepage**: [My Homepage](https://qbethq.github.io)
